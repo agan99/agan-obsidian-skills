@@ -1,0 +1,1 @@
+个人自用Obsidian的skills
